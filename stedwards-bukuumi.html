@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>St. Edwards SS Bukuumi</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* GLOBAL */
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Montserrat', sans-serif;}
+body {background:#f4f4f9; color:#333;}
+a {text-decoration:none; color:inherit;}
+h2,h3 {color:#00539C;}
+
+/* HERO */
+header {position:relative; height:100vh; overflow:hidden;}
+header img {width:100%; height:100vh; object-fit:cover; display:none;}
+header img.active {display:block; animation:fade 1.5s;}
+@keyframes fade {from{opacity:0.4;} to{opacity:1;}}
+.hero-text {position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+text-align:center; color:white; text-shadow:2px 2px 15px rgba(0,0,0,0.7);}
+.hero-text h1 {font-size:3.5rem; margin-bottom:15px; animation:slideDown 1.5s;}
+.hero-text p {font-size:1.8rem; animation:slideUp 1.5s;}
+@keyframes slideDown {from{transform:translate(-50%,-60%);opacity:0;} to{transform:translate(-50%,-50%);opacity:1;}}
+@keyframes slideUp {from{transform:translate(-50%,-40%);opacity:0;} to{transform:translate(-50%,-50%);opacity:1;}}
+
+/* NAV */
+nav {position:sticky; top:0; background:rgba(0,84,217,0.95); display:flex; justify-content:center;
+gap:30px; padding:15px 0; z-index:1000;}
+nav a {color:white; font-weight:700; transition:0.3s;}
+nav a:hover {color:#ffd700;}
+
+/* MAIN SECTIONS */
+main {max-width:1200px; margin:50px auto; padding:0 20px;}
+section {margin-bottom:80px;}
+section h2 {text-align:center; margin-bottom:25px; font-size:2.2rem;}
+section p {max-width:850px; margin:0 auto 20px auto; text-align:center; line-height:1.6;}
+
+/* CARDS */
+.cards {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px; margin-top:30px;}
+.card {background:white; padding:25px; border-radius:12px; box-shadow:0 8px 20px rgba(0,0,0,0.1); transition:0.4s;}
+.card:hover {transform:translateY(-8px); box-shadow:0 12px 30px rgba(0,0,0,0.2);}
+.card h3 {margin-bottom:15px; color:#0074D9;}
+.card p {font-size:1rem; line-height:1.4;}
+
+/* BUTTONS */
+.btn {display:inline-block; padding:12px 25px; margin-top:15px; background:#0074D9; color:white; border-radius:6px; transition:0.3s;}
+.btn:hover {background:#00539C; transform:scale(1.05);}
+
+/* GALLERY */
+.gallery {display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px;}
+.gallery img {width:100%; border-radius:10px; transition:0.4s;}
+.gallery img:hover {transform:scale(1.05); box-shadow:0 8px 20px rgba(0,0,0,0.3); cursor:pointer;}
+
+/* EVENTS */
+.event {background:white; padding:20px; margin-bottom:20px; border-radius:12px; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:0.3s;}
+.event:hover {transform:translateY(-5px); box-shadow:0 10px 25px rgba(0,0,0,0.2);}
+.event h4 {margin-bottom:10px; color:#0074D9;}
+.event p {font-size:0.95rem;}
+
+/* FOOTER */
+footer {background:#00539C; color:white; text-align:center; padding:25px 0;}
+footer a {color:white; margin:0 10px; font-size:1.2rem; transition:0.3s;}
+footer a:hover {color:#ffd700;}
+
+/* RESPONSIVE */
+@media(max-width:768px){.hero-text h1{font-size:2.5rem;}.hero-text p{font-size:1.2rem;}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header>
+<img src="download (1).jpg" class="active" alt="School Premises">
+<img src="download (2).jpg" alt="Classroom">
+<img src="download (3).jpg" alt="Achievements">
+<div class="hero-text">
+<h1>St. Edwards SS Bukuumi</h1>
+<p>Excellence in Education & Character</p>
+<a href="#admissions" class="btn">Apply Now</a>
+</div>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+<a href="#about">About</a>
+<a href="#admissions">Admissions</a>
+<a href="#academics">Academics</a>
+<a href="#gallery">Gallery</a>
+<a href="#events">Events</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main>
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+<p>St. Edwards SS Bukuumi nurtures students academically, morally, and socially. Join our community to achieve excellence in every field and grow with us!</p>
+</section>
+
+<!-- ADMISSIONS -->
+<section id="admissions">
+<h2>Admissions</h2>
+<p>Applications are open for students eager to excel. Submit your forms online or visit our school office for guidance.</p>
+<div class="cards">
+<div class="card">
+<h3>Apply Online</h3>
+<p>Submit your admission form securely from anywhere using our online system.</p>
+<a href="#" class="btn">Apply Now</a>
+</div>
+<div class="card">
+<h3>Visit School</h3>
+<p>Tour our facilities, meet teachers, and experience St. Edwards first-hand.</p>
+<a href="#" class="btn">Learn More</a>
+</div>
+</div>
+</section>
+
+<!-- ACADEMICS -->
+<section id="academics">
+<h2>Academics & Activities</h2>
+<div class="cards">
+<div class="card">
+<h3>Science & Technology</h3>
+<p>Modern labs and practical lessons to nurture future innovators.</p>
+</div>
+<div class="card">
+<h3>Languages & Arts</h3>
+<p>Encouraging creativity, communication, and cultural appreciation.</p>
+</div>
+<div class="card">
+<h3>Sports & Clubs</h3>
+<p>Football, athletics, debating clubs, and other co-curricular activities.</p>
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2>Photo Gallery</h2>
+<div class="gallery">
+<img src="download (1).jpg" alt="School Premises">
+<img src="download (2).jpg" alt="Classroom">
+<img src="download (3).jpg" alt="School Farm">
+<img src="download (4).jpg" alt="Achievements">
+<img src="download (5).jpg" alt="Communication Facilities">
+</div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+<h2>Upcoming Events</h2>
+<div class="event">
+<h4>Science Fair 2025</h4>
+<p>Date: 15th October 2025 | Location: Main Hall | Join us for an exciting display of innovation and creativity.</p>
+</div>
+<div class="event">
+<h4>Sports Day 2025</h4>
+<p>Date: 20th November 2025 | Location: School Grounds | A day filled with athletics, football matches, and fun competitions.</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+<p>St. Edwards SS Bukuumi, Bukuumi, Uganda<br>
+Phone: +256 700 000000<br>
+Email: info@stedwardssbukuumi.ac.ug</p>
+<a href="mailto:info@stedwardssbukuumi.ac.ug" class="btn">Send Email</a>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+&copy; 2025 St. Edwards SS Bukuumi | 
+<a href="#">Facebook</a> |
+<a href="#">Twitter</a> |
+<a href="#">Instagram</a>
+</footer>
+
+<!-- SCRIPTS -->
+<script>
+let slideIndex = 0;
+const slides = document.querySelectorAll('header img');
+
+function showSlides(){
+slides.forEach(slide => slide.classList.remove('active'));
+slideIndex++;
+if(slideIndex>slides.length) slideIndex=1;
+slides[slideIndex-1].classList.add('active');
+setTimeout(showSlides,5000);
+}
+showSlides();
+</script>
+</body>
+</html>
